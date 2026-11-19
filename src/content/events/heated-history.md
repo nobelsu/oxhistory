@@ -1,8 +1,10 @@
 ---
-title: Heated History
+title: History Pub Quiz
 date: 2026-11-26
+time: 8:30 PM
 type: social
-summary: Participate in casual debates about popular historical topics over
-  drinks and snacks.
+location: St Anne's College Bar
+summary: Test your historical knowledge in a casual pub quiz (with a £30 bar tab
+  for the winners!)
 draft: false
 ---
