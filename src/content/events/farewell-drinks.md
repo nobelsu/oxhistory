@@ -1,8 +1,9 @@
 ---
-title: Farewell drinks
+title: Christmas Drinks
 date: 2026-12-03
-time: 9:00 PM
+time: 8:00 PM
 type: social
-summary: Say goodbye to Michaelmas and fellow OUHS members at a final pub social.
+location: The Bear Inn
+summary: Celebrate the end of term with one last pub social!
 draft: false
 ---
