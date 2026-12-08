@@ -1,3 +1,11 @@
 {
-  "intro": "The Oxford History Society is proud to work with organisations who share our passion for history. Our sponsors help us put on talks, socials and welfare events throughout the year."
+  "intro": "The Oxford History Society is proud to work with organisations who share our passion for history. Our sponsors help us put on talks, socials and welfare events throughout the year.",
+  "sponsors": [
+    {
+      "name": "British Online Archives",
+      "logo": "/boa.jpg",
+      "url": "https://britishonlinearchives.com/",
+      "blurb": "The British Online Archives (BOA) is an online repository of more than six million records from archives like The National Archives and the British Library. Together, BOA and OUHS will work together to familiarise Oxford students with relevant materials only available on BOA, provide teaching using BOA's archival resources, and expand awareness of career opportunities in the archival field."
+    }
+  ]
 }
